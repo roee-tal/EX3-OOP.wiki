@@ -6,11 +6,12 @@ project implements a number of algorithms on the graph including calculate a sho
 
 graphical interface presenting the graph, and load json files to be a graph and more.
 
-We also created a Graphical User Interface to visualize any given directed weighted graph, and it's implemented methodsand algorithms.
+We also created a Graphical User Interface to visualize any given directed weighted graph, and it's implemented methods and algorithms.
 
-The computer which ran this program is windows system
+**The computer which run this program is windows system, with core i5 -8200Y,  and 16GB ram**
 
 [comparing python and java running times](https://github.com/roee-tal/EX3-OOP/wiki/Comparing-running-times)
+**Note** - the big graphs from the previous task we're too big to upload
 
 The rest of the relevant explanations are in the readme(the class design, principles, GUI and more)
 
