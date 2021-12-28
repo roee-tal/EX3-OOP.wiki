@@ -6,7 +6,9 @@ project implements a number of algorithms on the graph including calculate a sho
 
 graphical interface presenting the graph, and load json files to be a graph and more.
 
-We also created a Graphical User Interface to visualize any given directed weighted graph, and it's implemented methods and algorithms.
+We also created a Graphical User Interface to visualize any given directed weighted graph, and it's implemented methods
+
+ and algorithms.
 
 
 
