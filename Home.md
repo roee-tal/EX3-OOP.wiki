@@ -6,11 +6,13 @@ project implements a number of algorithms on the graph including calculate a sho
 
 graphical interface presenting the graph, and load json files to be a graph and more.
 
-We also created a Graphical User Interface to visualize any given directed weighted graph, and it's implemented methods
+We also created a Graphical User Interface to visualize any given directed weighted graph, and it's implemented methodsand algorithms.
 
- and algorithms.
+The computer which ran this program is windows system
 
+comparing python and java running times
 
+The rest of the relevant explanations are in the readme(the class design, principles, GUI and more)
 
 
 
