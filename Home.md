@@ -12,7 +12,7 @@ We also created a Graphical User Interface to visualize any given directed weigh
 
 [comparing python and java running times](https://github.com/roee-tal/EX3-OOP/wiki/Comparing-running-times)
 
-**Note** - the big graphs from the previous task we're too big to upload
+**Note** - the big graphs from the previous task we're too big to upload to github.
 
 The rest of the relevant explanations are in the readme(the class design, principles, GUI and more)
 
